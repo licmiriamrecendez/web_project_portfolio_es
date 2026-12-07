@@ -148,7 +148,11 @@ una base de datos.
 
 ## Portafolio publicado
 
-Próximamente disponible en Vercel.
+Puedes visitar mi portafolio profesional en el siguiente enlace:
+
+[Ver portafolio profesional](https://miriam-recendez-portfolio.vercel.app)
+
+Desplegado en Vercel con integración continua desde GitHub.
 
 ## Contacto
 
