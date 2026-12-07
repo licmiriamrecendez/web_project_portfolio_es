@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Curriculum - Miriam Recendez</title>
+    <title>Miriam Recendez | Full Stack Developer</title>
     <link rel="image/icon" href="favicon.ico" />
     <link rel="stylesheet" href="./styles/index.css" />
   </head>
@@ -13,17 +13,38 @@
       <div class="hero-text">
         <h1>Miriam Isabel Recendez Cervantes</h1>
 
-        <p>Desarrollador web junior</p>
+        <p class="hero-role">Full Stack Developer Junior</p>
 
-        <p>
-          Estudiante de desarrollo web junior. Practico creando interfaces
-          limpias y responsivas con HTML, CSS y JavaScript.
+        <p class="hero-description">
+          Desarrolladora web Junior con formación en TripleTen y experiencia
+          práctica en React, TypeScript, Node.js, Express y MongoDB. Combino mis
+          conocimientos tecnológicos con mi experiencia profesional en el sector
+          turístico para crear soluciones digitales funcionales, intuitivas y
+          responsivas.
         </p>
 
         <div class="buttons">
-          <a href="#" class="subrayado">Descargar CV</a>
-          <a href="#" class="subrayado">GitHub</a>
-          <a href="#" class="subrayado">Contáctame</a>
+          <a href="./documents/CV-Miriam-Recendez.pdf" download>
+            Descargar CV
+          </a>
+
+          <a
+            href="https://github.com/licmiriamrecendez"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/miriam-isabel-recendez-cervantes-610a2241b/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+
+          <a href="mailto:lic.miriamrecendez@gmail.com"> Contáctame </a>
         </div>
       </div>
 
@@ -33,88 +54,347 @@
     </header>
 
     <main class="container">
-      <section class="skills">
-        <h2 class="skills-title">Habilidades y herramientas</h2>
+      <section class="skills" id="skills">
+        <h2 class="skills-title">Habilidades técnicas</h2>
 
-        <div class="skills-icons">
-          <img src="/images/Group 120570.png" alt="html" />
-          <img src="/images/Group 2087326844.png" alt="css" />
-          <img src="/images/Group 120568.svg" alt="javascript" />
-          <img src="/images/Group 2087326846.png" alt="github" />
-          <img src="/images/Group 2087326848.png" alt="chatgpt" />
+        <p class="skills-description">
+          Tecnologías y herramientas que utilizo para desarrollar aplicaciones
+          web.
+        </p>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>React</span>
+              <span>Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Backend</h3>
+            <div class="skill-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>REST APIs</span>
+              <span>JWT</span>
+              <span>bcrypt</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Bases de datos</h3>
+            <div class="skill-tags">
+              <span>MongoDB</span>
+              <span>Mongoose</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Herramientas</h3>
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>VS Code</span>
+              <span>Vite</span>
+              <span>Webpack</span>
+              <span>Postman</span>
+              <span>Vercel</span>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="container projects">
+      <section class="container projects" id="projects">
         <h2>Proyectos destacados</h2>
 
+        <p class="projects-description">
+          Soluciones digitales que he desarrollado aplicando mis conocimientos
+          de Frontend y Backend.
+        </p>
+
         <div class="project-grid">
-          <div class="card">
+          <!-- PROYECTO 1: 4 DIOSES VIAJES -->
+
+          <article class="card">
             <div class="card__image">
-              <img src="/images/Rectangle 3.png" alt="proyecto" />
-              <div class="card__skills">
-                <img src="/images/Group 120570.png" alt="html" />
-                <img src="/images/Group 2087326844.png" alt="css" />
-              </div>
+              <img
+                src="./images/4-dioses-viajes.png"
+                alt="Sitio web de 4 Dioses Viajes"
+              />
             </div>
 
             <div class="card__content">
-              <div class="card__content__skills">
-                <h3>Página web de cafetería</h3>
-                <p>Desarrollo de landing page responsive.</p>
-                <p>
-                  Desarrollo de una landing page responsiva para una cafetería
-                  siguiendo un brief de diseño. Incluye estructura semántica,
-                  maquetación con Flexbox, creación de secciones nuevas y un
-                  formulario de contacto funcional.Logro: Implementé desde cero
-                  el diseño completo de la página, organicé el proyecto con
-                  buenas prácticas y publiqué la versión final utilizando GitHub
-                  Pages.
-                </p>
-                <img src="/images/Group 2087326849.png" alt="demo" />
-                <img src="/images/Group 2087326847.png" alt="git" />
+              <span class="card__category"> Proyecto comercial </span>
+
+              <h3>4 Dioses Viajes</h3>
+
+              <p>
+                Desarrollo de un sitio web comercial para una agencia de viajes,
+                orientado a promocionar servicios turísticos y facilitar la
+                comunicación con los clientes.
+              </p>
+
+              <div class="skill-tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Vite</span>
+                <span>CSS</span>
+              </div>
+
+              <div class="card__links">
+                <a
+                  class="card__demo"
+                  href="https://project-4-dioses-viajes.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver demo en vivo
+                </a>
+
+                <a
+                  href="https://github.com/licmiriamrecendez/project-4-dioses-viajes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver código en GitHub
+                </a>
               </div>
             </div>
+          </article>
+
+          <!-- PROYECTO 2: AROUND FULL STACK -->
+
+          <article class="card">
+            <div class="card__image">
+              <img
+                src="./images/around-full.png"
+                alt="Aplicación Around the U.S."
+              />
+            </div>
+
+            <div class="card__content">
+              <span class="card__category"> Proyecto Full Stack </span>
+
+              <h3>Around the U.S.</h3>
+
+              <p>
+                Aplicación web para compartir fotografías, gestionar perfiles de
+                usuario e interactuar con publicaciones. Incluye autenticación
+                JWT, rutas protegidas, API REST y base de datos.
+              </p>
+
+              <div class="skill-tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>JWT</span>
+              </div>
+
+              <div class="card__links">
+                <a
+                  class="card__demo"
+                  href="https://web-project-around-full-w3kw.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver demo en vivo
+                </a>
+
+                <a
+                  href="https://github.com/licmiriamrecendez/web_project_around_full"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver código en GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 3: NOTES APP -->
+
+          <article class="card">
+            <div class="card__image">
+              <img
+                src="./images/notes-app.png"
+                alt="Aplicación de gestión de notas"
+              />
+            </div>
+
+            <div class="card__content">
+              <span class="card__category"> Proyecto Full Stack </span>
+
+              <h3>Notes App</h3>
+
+              <p>
+                Aplicación para la gestión de notas personales con autenticación
+                de usuarios, almacenamiento en base de datos, autorización y
+                protección de información.
+              </p>
+
+              <div class="skill-tags">
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>REST API</span>
+                <span>JWT</span>
+              </div>
+
+              <div class="card__links">
+                <a
+                  class="card__demo"
+                  href="https://lat-web-notes-full-eosin.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver demo en vivo
+                </a>
+
+                <a
+                  href="https://github.com/licmiriamrecendez/lat-web-notes-full"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver código en GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCIA PROFESIONAL -->
+
+      <section class="experience" id="experience">
+        <h2 class="experience-title">Experiencia profesional</h2>
+
+        <p class="experience-description">
+          Mi trayectoria profesional complementa mis conocimientos tecnológicos
+          y mi capacidad para desarrollar soluciones digitales.
+        </p>
+
+        <article class="experience-card">
+          <div class="experience-header">
+            <h3>Agente de Viajes</h3>
+
+            <p class="experience-company">4 Dioses Viajes</p>
+
+            <p class="experience-date">Tonalá, Jalisco, México | Actualidad</p>
           </div>
 
-          <div class="card">
-            <div class="card__image">
-              <img src="/images/Rectangle 5.png" alt="proyecto" />
-              <div class="card__skills-2">
-                <img src="/images/Group 120568.svg" alt="javascript" />
-                <img src="/images/Group 2087326848.png" alt="chatgpt" />
-              </div>
-            </div>
-            <h3>Mi proyecto</h3>
-            <p>Descripción del proyecto.</p>
+          <p class="experience-summary">
+            Gestión comercial y administrativa de servicios turísticos
+            nacionales e internacionales, combinando experiencia empresarial con
+            soluciones tecnológicas.
+          </p>
+
+          <ul class="experience-list">
+            <li>Asesoramiento personalizado y atención al cliente.</li>
+
+            <li>
+              Gestión de reservaciones de vuelos, hoteles, transporte terrestre
+              y servicios turísticos.
+            </li>
+
+            <li>
+              Organización y coordinación de viajes individuales y grupales.
+            </li>
+
+            <li>Elaboración de cotizaciones y presupuestos.</li>
+
+            <li>
+              Administración de pagos, facturación y gestión de proveedores.
+            </li>
+
+            <li>Resolución de incidencias y seguimiento de clientes.</li>
+
+            <li>
+              Desarrollo del sitio web comercial de la agencia utilizando React,
+              TypeScript y CSS.
+            </li>
+          </ul>
+
+          <div class="skill-tags">
+            <span>Gestión empresarial</span>
+            <span>Comunicación efectiva</span>
+            <span>Liderazgo</span>
+            <span>Pensamiento analítico</span>
+            <span>Resolución de problemas</span>
+            <span>Organización</span>
           </div>
-        </div>
+        </article>
       </section>
     </main>
 
-    <footer class="contenedor">
-      <h3>Contacto</h3>
+    <footer class="contenedor" id="contact">
+      <span class="contact-label">CONTACTO</span>
 
-      <a href="mailto:lic.miriamrecendez.com" class="email">
-        lic.miriamrecendez.com
+      <h3>¡Trabajemos juntos!</h3>
+
+      <p class="contact-description">
+        Abierta a nuevas oportunidades profesionales, proyectos de desarrollo
+        web y colaboraciones tecnológicas.
+      </p>
+
+      <a href="mailto:lic.miriamrecendez@gmail.com" class="email">
+        lic.miriamrecendez@gmail.com
       </a>
 
       <div class="social">
         <a
-          href="https://www.facebook.com"
+          href="https://github.com/licmiriamrecendez"
           target="_blank"
-          class="icon facebook"
+          rel="noopener noreferrer"
+          class="social-link"
         >
-          <img src="/images/face.png" alt="Facebook" />
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.03-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.76 10.76 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.62 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75z"
+            />
+          </svg>
+          GitHub
         </a>
 
         <a
-          href="https://www.instagram.com"
+          href="https://www.linkedin.com/in/miriam-isabel-recendez-cervantes-610a2241b/"
           target="_blank"
-          class="icon instagram"
+          rel="noopener noreferrer"
+          class="social-link"
         >
-          <img src="/images/Negative.png" alt="Instagram" />
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.5 18H6V9h2.5v9zM7.25 7.75a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 18h-2.5v-4.5c0-1.2-.5-2-1.6-2s-1.9.8-1.9 2V18H9.5V9H12v1.2c.5-.8 1.4-1.4 2.6-1.4 2.2 0 3.4 1.4 3.4 4V18z"
+            />
+          </svg>
+          LinkedIn
         </a>
+
+        <a href="mailto:lic.miriamrecendez@gmail.com" class="social-link">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+          </svg>
+          Correo
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Miriam Isabel Recendez Cervantes</p>
+        <p>Diseñado y desarrollado con HTML y CSS.</p>
       </div>
     </footer>
   </body>
